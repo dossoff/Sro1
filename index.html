@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Дифференцированный набор интерактивных заданий по информатике: алгоритмы, ветвления и циклы.">
+  <title>СРО 1 — Дифференцированные задания по информатике</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow"><span></span> СРО 1 · Информатика</div>
+      <h1>Алгоритмы, ветвления и циклы</h1>
+      <p>Дифференцированный набор интерактивных заданий для учащихся 8 класса. Выполняйте задания по своему уровню, проверяйте ответы и отслеживайте результат.</p>
+      <div class="hero-meta">
+        <span>Класс: 8</span><span>Предмет: информатика</span><span>Время: 40–45 минут</span><span>Заданий: 10</span>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Разделы работы">
+      <button class="tab-btn active" data-tab="tasks">Интерактивные задания</button>
+      <button class="tab-btn" data-tab="plan">Дифференцированный план</button>
+      <button class="tab-btn" data-tab="materials">Материалы и ИКТ</button>
+    </nav>
+
+    <section class="tab-panel active" id="tasks">
+      <div class="intro-grid">
+        <article class="panel">
+          <h2>Цель учебного набора</h2>
+          <p>Закрепить понимание алгоритма, научиться читать простые блок-схемы, применять условный оператор и циклы. Уровень заданий постепенно повышается: от распознавания понятий до анализа программного кода.</p>
+          <div class="stats">
+            <div class="stat"><strong>1–3</strong><small>начальный уровень</small></div>
+            <div class="stat"><strong>4–7</strong><small>базовый уровень</small></div>
+            <div class="stat"><strong>8–10</strong><small>продвинутый уровень</small></div>
+          </div>
+        </article>
+        <aside class="panel progress-panel">
+          <div>
+            <div class="progress-top"><strong>Ваш прогресс</strong><span id="progress-count">0 / 10</span></div>
+            <div class="progress-track" aria-label="Прогресс выполнения"><div class="progress-fill" id="progress-fill"></div></div>
+            <div class="score-line" style="margin-top:10px">Правильных ответов: <b id="score-count">0</b> из 10</div>
+          </div>
+          <div class="action-row">
+            <button class="btn btn-primary" id="check-all">Проверить все</button>
+            <button class="btn btn-light" id="reset-all">Начать заново</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="section-heading">
+        <div><h2>Практическая часть</h2><p>Выберите ответ или введите результат, затем нажмите «Проверить».</p></div>
+      </div>
+
+      <section class="level-block level-support">
+        <div class="level-title"><div class="level-mark">А</div><div><h3>Начальный уровень — задания 1–3</h3><p>Для учащихся, которым требуется дополнительная опора и пошаговое объяснение</p></div></div>
+        <div class="task-grid">
+          <article class="task-card" data-task="1" data-type="choice" data-answer="a">
+            <div class="task-head"><span class="task-number">Задание 01</span><span class="tag tag-support">Начальный</span></div>
+            <h4>Что такое алгоритм?</h4>
+            <p class="prompt">Выберите наиболее точное определение.</p>
+            <div class="options">
+              <label class="option"><input type="radio" name="q1" value="a"> Точная последовательность команд для решения задачи</label>
+              <label class="option"><input type="radio" name="q1" value="b"> Любой текст, записанный на компьютере</label>
+              <label class="option"><input type="radio" name="q1" value="c"> Устройство для хранения информации</label>
+              <label class="option"><input type="radio" name="q1" value="d"> Случайный набор действий</label>
+            </div>
+            <div class="hint">Подсказка: алгоритм должен быть понятным и приводить к определённому результату.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="2" data-type="choice" data-answer="b">
+            <div class="task-head"><span class="task-number">Задание 02</span><span class="tag tag-support">Начальный</span></div>
+            <h4>Найди блок-схему</h4>
+            <p class="prompt">Какой геометрической фигурой в блок-схеме обычно обозначают проверку условия?</p>
+            <div class="options">
+              <label class="option"><input type="radio" name="q2" value="a"> Прямоугольник</label>
+              <label class="option"><input type="radio" name="q2" value="b"> Ромб</label>
+              <label class="option"><input type="radio" name="q2" value="c"> Овал</label>
+              <label class="option"><input type="radio" name="q2" value="d"> Параллелограмм</label>
+            </div>
+            <div class="hint">Подсказка: у этой фигуры четыре стороны, а её вершины направлены вверх, вниз и в стороны.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="3" data-type="choice" data-answer="c">
+            <div class="task-head"><span class="task-number">Задание 03</span><span class="tag tag-support">Начальный</span></div>
+            <h4>Линейный алгоритм</h4>
+            <p class="prompt">Какой пример показывает линейный алгоритм, в котором команды выполняются последовательно?</p>
+            <div class="options">
+              <label class="option"><input type="radio" name="q3" value="a"> Ввести число → если оно положительное, вывести его</label>
+              <label class="option"><input type="radio" name="q3" value="b"> Повторять действие 5 раз</label>
+              <label class="option"><input type="radio" name="q3" value="c"> Ввести два числа → сложить их → вывести сумму</label>
+              <label class="option"><input type="radio" name="q3" value="d"> Пока ответ неверный, повторять вопрос</label>
+            </div>
+            <div class="hint">Подсказка: в линейном алгоритме нет ни проверки условия, ни повторения команд.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="level-block level-base">
+        <div class="level-title"><div class="level-mark">B</div><div><h3>Базовый уровень — задания 4–7</h3><p>Для учащихся, которые освоили основные понятия и готовы применять их самостоятельно</p></div></div>
+        <div class="task-grid">
+          <article class="task-card" data-task="4" data-type="text" data-answer="нечетное|нечётное">
+            <div class="task-head"><span class="task-number">Задание 04</span><span class="tag tag-base">Базовый</span></div>
+            <h4>Результат ветвления</h4>
+            <p class="prompt">Какое слово выведет программа, если переменная <b>x</b> равна 7?</p>
+            <pre class="code">x = 7
+if x % 2 == 0:
+    print("Чётное")
+else:
+    print("Нечётное")</pre>
+            <input class="answer-input" type="text" name="q4" placeholder="Введите результат программы" autocomplete="off">
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="5" data-type="text" data-answer="n%2==0|n%2= =0">
+            <div class="task-head"><span class="task-number">Задание 05</span><span class="tag tag-base">Базовый</span></div>
+            <h4>Проверка чётности</h4>
+            <p class="prompt">Запишите условие на Python, которое проверяет, что целое число <b>n</b> является чётным. Используйте оператор остатка от деления <b>%</b>.</p>
+            <input class="answer-input" type="text" name="q5" placeholder="Например: n % 2 == 0" autocomplete="off">
+            <div class="hint">Подсказка: чётное число делится на 2 без остатка. Для сравнения в Python используют ==.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="6" data-type="text" data-answer="1 2 3|1,2,3|123">
+            <div class="task-head"><span class="task-number">Задание 06</span><span class="tag tag-base">Базовый</span></div>
+            <h4>Что выведет цикл?</h4>
+            <p class="prompt">Запишите числа в том порядке, в котором их выведет программа.</p>
+            <pre class="code">for i in range(1, 4):
+    print(i, end=" ")</pre>
+            <input class="answer-input" type="text" name="q6" placeholder="Введите последовательность чисел" autocomplete="off">
+            <div class="hint">Подсказка: правая граница range не включается в последовательность.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="7" data-type="number" data-answer="5">
+            <div class="task-head"><span class="task-number">Задание 07</span><span class="tag tag-base">Базовый</span></div>
+            <h4>Количество повторений</h4>
+            <p class="prompt">Сколько раз выполнится тело цикла?</p>
+            <pre class="code">for i in range(2, 7):
+    print(i)</pre>
+            <input class="answer-input" type="number" name="q7" placeholder="Введите количество повторений">
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="level-block level-advanced">
+        <div class="level-title"><div class="level-mark">C</div><div><h3>Продвинутый уровень — задания 8–10</h3><p>Для учащихся, готовых анализировать составные условия и самостоятельно прослеживать работу программы</p></div></div>
+        <div class="task-grid">
+          <article class="task-card" data-task="8" data-type="choice" data-answer="c">
+            <div class="task-head"><span class="task-number">Задание 08</span><span class="tag tag-advanced">Продвинутый</span></div>
+            <h4>Составное условие</h4>
+            <p class="prompt">Ученик допускается к экзамену, если набрал не менее 50 баллов <b>и</b> посетил не менее 75% занятий. Какое условие соответствует этому правилу?</p>
+            <div class="options">
+              <label class="option"><input type="radio" name="q8" value="a"> score &gt;= 50 or attendance &gt;= 75</label>
+              <label class="option"><input type="radio" name="q8" value="b"> score &lt; 50 and attendance &lt; 75</label>
+              <label class="option"><input type="radio" name="q8" value="c"> score &gt;= 50 and attendance &gt;= 75</label>
+              <label class="option"><input type="radio" name="q8" value="d"> score == 50 or attendance == 75</label>
+            </div>
+            <div class="hint">Подсказка: слово «и» означает, что обе части условия должны быть истинными.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="9" data-type="text" data-answer="2 4 6|2,4,6">
+            <div class="task-head"><span class="task-number">Задание 09</span><span class="tag tag-advanced">Продвинутый</span></div>
+            <h4>Фильтрация чисел</h4>
+            <p class="prompt">Какие числа будут выведены программой? Запишите их через пробел.</p>
+            <pre class="code">for n in range(2, 7):
+    if n % 2 == 0:
+        print(n, end=" ")</pre>
+            <input class="answer-input" type="text" name="q9" placeholder="Введите результат" autocomplete="off">
+            <div class="hint">Подсказка: сначала определите числа в диапазоне, затем оставьте только те, которые делятся на 2 без остатка.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+
+          <article class="task-card" data-task="10" data-type="number" data-answer="21">
+            <div class="task-head"><span class="task-number">Задание 10</span><span class="tag tag-advanced">Продвинутый</span></div>
+            <h4>Цикл с условием</h4>
+            <p class="prompt">Вычислите итоговое значение переменной <b>s</b> после выполнения программы.</p>
+            <pre class="code">s = 0
+for i in range(1, 6):
+    if i % 2 == 0:
+        s += i * 2
+    else:
+        s += i
+print(s)</pre>
+            <input class="answer-input" type="number" name="q10" placeholder="Введите итоговое значение">
+            <div class="hint">Подсказка: для нечётных чисел прибавляется само число, для чётных — удвоенное число.</div>
+            <div class="task-actions"><button class="check-btn">Проверить</button><span class="feedback" aria-live="polite"></span></div>
+          </article>
+        </div>
+      </section>
+      <div class="note"><b>Как выполнять работу:</b> учащиеся начального уровня выполняют задания 1–3 при поддержке учителя; базового — задания 4–7; продвинутого — задания 8–10. При наличии времени можно попробовать задания следующего уровня. Результаты проверки показываются сразу после ответа.</div>
+    </section>
+
+    <section class="tab-panel" id="plan">
+      <div class="section-heading"><div><h2>Дифференцированный учебный план</h2><p>Тема урока: «Алгоритмы, ветвления и циклы», 8 класс · продолжительность 45 минут</p></div></div>
+      <div class="content-grid">
+        <article class="info-card">
+          <h3><span class="icon">◎</span> Цель и ожидаемые результаты</h3>
+          <p><b>Цель:</b> организовать изучение и закрепление алгоритмических конструкций с учётом индивидуального уровня подготовки учащихся.</p>
+          <ul>
+            <li>объяснять понятие алгоритма и различать линейную, разветвляющуюся и циклическую структуры;</li>
+            <li>читать простые фрагменты блок-схем и программного кода;</li>
+            <li>определять результат выполнения условного оператора и цикла;</li>
+            <li>применять условия и повторения для решения учебных задач.</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3><span class="icon">◷</span> Этапы учебного занятия</h3>
+          <ol>
+            <li><b>Организационный этап и мотивация — 3 мин.</b> Объявление темы, короткий пример алгоритма из повседневной жизни.</li>
+            <li><b>Актуализация знаний — 5 мин.</b> Вопросы о командах, порядке действий и блок-схемах.</li>
+            <li><b>Объяснение и образец — 10 мин.</b> Разбор if/else, for и примеров выполнения кода.</li>
+            <li><b>Дифференцированная практика — 22 мин.</b> Работа по уровневым наборам заданий.</li>
+            <li><b>Рефлексия и итог — 5 мин.</b> Самооценка, обсуждение ошибок и определение дальнейшей работы.</li>
+          </ol>
+        </article>
+        <article class="info-card full">
+          <h3><span class="icon">▦</span> Работа с группами разного уровня</h3>
+          <table class="plan-table">
+            <thead><tr><th>Группа</th><th>Особенности и задания</th><th>Методы и поддержка</th><th>Ожидаемый результат</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="group-chip chip-a">Группа А · начальный</span></td>
+                <td>Учащиеся, которым трудно самостоятельно применять понятия. Задания 1–3: определение алгоритма, распознавание символа условия, выбор линейной последовательности.</td>
+                <td>Наглядные карточки с символами блок-схем; готовые примеры; пошаговая инструкция; работа в паре; дополнительные вопросы учителя и консультация после объяснения.</td>
+                <td>Ученик распознаёт основные алгоритмические конструкции и объясняет простые примеры с опорой на подсказки.</td>
+              </tr>
+              <tr>
+                <td><span class="group-chip chip-b">Группа B · базовый</span></td>
+                <td>Учащиеся, понимающие основные понятия. Задания 4–7: анализ if/else, запись условия чётности, определение вывода и числа повторений цикла.</td>
+                <td>Самостоятельное выполнение; памятка по операторам; взаимопроверка в парах; при затруднении — разбор одного аналогичного примера с учителем.</td>
+                <td>Ученик самостоятельно применяет ветвление и цикл в типовых задачах и объясняет ход решения.</td>
+              </tr>
+              <tr>
+                <td><span class="group-chip chip-c">Группа C · продвинутый</span></td>
+                <td>Учащиеся, уверенно владеющие основами. Задания 8–10: составное условие, фильтрация значений, вычисление результата цикла с ветвлением.</td>
+                <td>Самостоятельный анализ кода; поиск альтернативного решения; дополнительная задача на составление собственной программы; консультация по запросу.</td>
+                <td>Ученик анализирует сочетание условий и циклов, аргументирует ответ и переносит знания на новую задачу.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="info-card">
+          <h3><span class="icon">✓</span> Оценивание результатов</h3>
+          <p>Каждое задание оценивается в 1 балл. Электронная проверка показывает правильность ответа и общий результат, а учитель дополнительно учитывает самостоятельность и объяснение решения.</p>
+          <div class="criteria">
+            <div><b>Начальный</b><span>2–3 верных ответа из 3 — освоены базовые понятия.</span></div>
+            <div><b>Базовый</b><span>3–4 верных ответа из 4 — освоены типовые операции.</span></div>
+            <div><b>Продвинутый</b><span>2–3 верных ответа из 3 — освоен анализ составных алгоритмов.</span></div>
+          </div>
+        </article>
+        <article class="info-card">
+          <h3><span class="icon">↗</span> Индивидуальная поддержка</h3>
+          <ul>
+            <li>предоставить дополнительное время на выполнение и возможность повторной попытки;</li>
+            <li>показать алгоритм решения на конкретном примере, постепенно убирая подсказки;</li>
+            <li>использовать цветовое выделение условий, команд и повторяющихся действий;</li>
+            <li>провести короткую индивидуальную консультацию или работу с подготовленным одноклассником;</li>
+            <li>после урока предложить 1–2 аналогичных интерактивных упражнения для закрепления.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="materials">
+      <div class="section-heading"><div><h2>Самостоятельная работа и применение ИКТ</h2><p>Материалы для углубления темы и организация дистанционной поддержки учащихся</p></div></div>
+      <div class="content-grid">
+        <article class="info-card">
+          <h3><span class="icon">★</span> Дополнительные материалы для продвинутых учащихся</h3>
+          <p>Учащиеся, быстро выполнившие основной набор, могут выбрать одну или несколько задач для самостоятельного изучения.</p>
+          <div class="resource"><div class="resource-num">1</div><div><strong>Повторить вложенные условия</strong><span>Разобрать примеры, в которых внутри одного if используется ещё одна проверка. Объяснить, в каком порядке проверяются условия.</span></div></div>
+          <div class="resource"><div class="resource-num">2</div><div><strong>Составить алгоритм подсчёта</strong><span>Написать программу, которая находит сумму всех чётных чисел от 1 до 20, и проверить результат вручную.</span></div></div>
+          <div class="resource"><div class="resource-num">3</div><div><strong>Мини-проект «Проверка пароля»</strong><span>Составить алгоритм, который проверяет длину пароля и выводит сообщение о том, подходит ли он по заданному правилу.</span></div></div>
+          <div class="resource"><div class="resource-num">4</div><div><strong>Сравнить способы решения</strong><span>Решить одну задачу с помощью цикла for, а затем описать, в каких случаях удобнее использовать while.</span></div></div>
+        </article>
+        <article class="info-card">
+          <h3><span class="icon">▤</span> Поддержка учащихся, испытывающих трудности</h3>
+          <ul>
+            <li><b>Наглядные материалы:</b> схемы линейного алгоритма, ветвления и цикла; карточки с обозначениями блок-схем.</li>
+            <li><b>Пошаговые памятки:</b> сначала определить входные данные, затем условие или повторение, после этого проследить результат.</li>
+            <li><b>Дополнительные упражнения:</b> короткие задания на выбор правильного условия и прогноз одной-двух команд.</li>
+            <li><b>Консультации:</b> индивидуальное объяснение, разбор типичных ошибок и повторная проверка аналогичного задания.</li>
+            <li><b>Постепенное усложнение:</b> переход к следующему уровню после освоения предыдущего, без сравнения учеников между собой.</li>
+          </ul>
+        </article>
+        <article class="info-card full">
+          <h3><span class="icon">⌘</span> Использование ИКТ и дистанционного обучения</h3>
+          <table class="plan-table">
+            <thead><tr><th>Инструмент</th><th>Как применяется</th><th>Для кого особенно полезен</th></tr></thead>
+            <tbody>
+              <tr><td><b>Данный HTML-тренажёр</b></td><td>Открывается в браузере на компьютере или телефоне. Ученик выбирает ответ, получает автоматическую обратную связь и видит свой прогресс. Файл можно использовать без подключения к интернету.</td><td>Для всех групп: уровень заданий выбирается в соответствии с подготовкой.</td></tr>
+              <tr><td><b>Видеоурок или короткая запись экрана</b></td><td>Учитель демонстрирует разбор блок-схемы, работу if/else и пошаговое выполнение цикла. Видео можно просмотреть повторно.</td><td>Для начального уровня и учащихся, которым нужно повторное объяснение.</td></tr>
+              <tr><td><b>Google Classroom или Moodle</b></td><td>Размещение HTML-файла, инструкций и дополнительных заданий; приём результатов и обратная связь от учителя.</td><td>Для организации индивидуального темпа и самостоятельной работы.</td></tr>
+              <tr><td><b>Google Meet или Microsoft Teams</b></td><td>Онлайн-консультации, демонстрация экрана, совместный разбор ошибок и ответы на вопросы.</td><td>Для учащихся, которым требуется помощь учителя.</td></tr>
+              <tr><td><b>Мобильный телефон</b></td><td>Выполнение коротких упражнений в браузере и просмотр видеоинструкций в удобное время.</td><td>Для повторения темы дома и учащихся, у которых нет постоянного доступа к компьютеру.</td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="info-card full">
+          <h3><span class="icon">✓</span> Вывод</h3>
+          <p>Дифференциация позволяет каждому ученику работать с посильным уровнем сложности и постепенно развивать навыки алгоритмического мышления. Интерактивный HTML-набор заменяет упражнения на LearningApps: задания доступны в одном файле, ответы проверяются автоматически, а подсказки помогают самостоятельно обнаруживать и исправлять ошибки. Учитель при этом сохраняет возможность оказывать индивидуальную поддержку и предоставлять продвинутым учащимся дополнительные задачи.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer><span>СРО 1 · Дифференцированное обучение по информатике</span><span>Интерактивный HTML-файл · Работает в современном браузере</span></footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
